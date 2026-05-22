@@ -45,3 +45,7 @@ Para mantener EPrints sincronizado diariamente, agrega el script a tu programado
 Ejemplo para ejecutar todos los días a las 02:00 AM:
 ```bash
 0 2 * * * /ruta/absoluta/a/tu/script/cosecha_tesis.sh
+
+🤝 Contribuciones y Reportes
+
+Los pull requests son bienvenidos. Si utilizas este puente de sincronización en tu biblioteca o universidad, nos encantaría saberlo. Para cambios importantes, por favor abre un issue primero para discutir lo que te gustaría cambiar.
